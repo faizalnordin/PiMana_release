@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "0.10.0",
+  "versionCode": 20,
+  "versionName": "0.10.1",
   "releaseDate": "2026-11-25",
   "minSdkVersion": 21,
-  "apkUrl": "https://raw.githubusercontent.com/faizalnordin/PiMana_release/main/pimana-v0.10.0.apk",
+  "apkUrl": "https://raw.githubusercontent.com/faizalnordin/PiMana_release/main/pimana-v0.10.1.apk",
   "fallbackUrl": "https://t.me/pimana",
-  "title": "PiMana v0.10.0 (Build 19)",
+  "title": "PiMana v0.10.1 (Build 20)",
   "changelog": [
     "🚀 Enjin Laluan Baharu & Rentas Sempadan: Laluan lebih pantas dan tepat meliputi 4 negara (Malaysia, Singapura, Brunei, Thailand).",
     "⭐ Carian Terkini & Lokasi Kegemaran: Simpan sehingga 10 carian terkini secara peribadi dan akses pantas lokasi kegemaran 1-sentuhan.",

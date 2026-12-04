@@ -2,16 +2,16 @@
 
 This repository serves as the official public over-the-air (OTA) distribution and update channel for **PiMana** (Private Personal Automotive Navigation for Malaysians).
 
-## Latest Release: v0.10.0 (Build 19)
+## Latest Release: v0.10.1 (Build 20)
 
-- **Direct Download**: [pimana-v0.10.0.apk](pimana-v0.10.0.apk) (1.98 MB)
+- **Direct Download**: [pimana-v0.10.1.apk](pimana-v0.10.1.apk) (1.98 MB)
 - **Mirror APK**: [pimana.apk](pimana.apk)
 - **Release Date**: 2026-11-25
 - **Package Name**: `com.pimana.app`
 - **Min SDK**: Android 5.0 (API 21)
 - **Target SDK**: Android 9.0 (API 28)
 
-### What's New in v0.10.0:
+### What's New in v0.10.1:
 - 🚀 🚀 Enjin Laluan Baharu & Rentas Sempadan: Laluan lebih pantas dan tepat meliputi 4 negara (Malaysia, Singapura, Brunei, Thailand).
 - 🚀 ⭐ Carian Terkini & Lokasi Kegemaran: Simpan sehingga 10 carian terkini secara peribadi dan akses pantas lokasi kegemaran 1-sentuhan.
 - 🚀 📷 Kamera CCTV Lebuhraya: Butang togol kamera CCTV LLM/PLUS terus pada menu pantas dengan paparan imej langsung.
@@ -32,7 +32,7 @@ Sekiranya anda ingin memaparkan PiMana pada skrin Android Auto kereta anda:
 2. **Pasang APK Menggunakan KingInstaller**:
    - Google secara lalai menyekat aplikasi luar (*sideload*) daripada dipaparkan di Android Auto melainkan ia dipasang dengan pengenalan Google Play Store.
    - Muat turun aplikasi percuma **[KingInstaller](https://github.com/fcaronte/KingInstaller/releases)** di telefon anda.
-   - Buka KingInstaller, pilih fail APK `pimana-v0.10.0.apk`, dan tekan **"Install as king"**.
+   - Buka KingInstaller, pilih fail APK `pimana-v0.10.1.apk`, dan tekan **"Install as king"**.
    - Buka **Android Auto > Customize Launcher** di telefon anda. Ikon **PiMana** kini akan muncul dan boleh diaktifkan.
 
 > [!NOTE]
@@ -56,6 +56,7 @@ Sekiranya anda ingin memaparkan PiMana pada skrin Android Auto kereta anda:
 - [pimana-v0.6.0.apk](old_version/pimana-v0.6.0.apk) (0.48 MB)
 - [pimana-v0.5.1.apk](old_version/pimana-v0.5.1.apk) (0.48 MB)
 - [pimana-v0.4.0.apk](old_version/pimana-v0.4.0.apk) (0.46 MB)
+- [pimana-v0.10.0.apk](old_version/pimana-v0.10.0.apk) (1.98 MB)
 
 ---
 *Official Telegram Channel*: https://t.me/pimana
